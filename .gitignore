@@ -1,0 +1,22 @@
+# 编译产物
+*.exe
+*.dll
+*.obj
+*.pdb
+bin/
+obj/
+导出/
+export-report.json
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vs/
+.vscode/
+*.user
+__pycache__/
+*.pyc
+
+# 本地配置/日志
+settings.ini
+*.log
